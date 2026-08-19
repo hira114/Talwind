@@ -1,0 +1,1886 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NASA | Explore Beyond</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+
+    <!-- Google Font -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+
+<body class="overflow-x-hidden bg-black font-[Inter] text-white">
+
+
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
+
+<header
+    class="fixed left-0 top-0 z-50 w-full border-b border-white/10 bg-black/80 backdrop-blur-xl"
+>
+
+    <div
+        class="mx-auto flex max-w-7xl items-center justify-between px-5 py-3"
+    >
+
+        <!-- LOGO -->
+
+        <a
+            href="#home"
+            class="group flex items-center gap-3"
+        >
+
+            <div
+                class="flex h-11 w-11 items-center justify-center rounded-full bg-white transition duration-500 group-hover:rotate-6 group-hover:scale-110"
+            >
+
+                <span
+                    class="text-xs font-black italic text-blue-700"
+                >
+                    NASA
+                </span>
+
+            </div>
+
+
+            <div class="hidden sm:block">
+
+                <h1 class="font-bold tracking-wide">
+                    NASA
+                </h1>
+
+                <p
+                    class="text-[8px] uppercase tracking-[0.3em] text-gray-500"
+                >
+                    Explore Beyond
+                </p>
+
+            </div>
+
+        </a>
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="hidden items-center gap-7 md:flex">
+
+            <a
+                href="#home"
+                class="text-sm text-gray-400 transition duration-300 hover:text-white"
+            >
+                Home
+            </a>
+
+            <a
+                href="#missions"
+                class="text-sm text-gray-400 transition duration-300 hover:text-white"
+            >
+                Missions
+            </a>
+
+            <a
+                href="#artemis"
+                class="text-sm text-gray-400 transition duration-300 hover:text-white"
+            >
+                Artemis
+            </a>
+
+            <a
+                href="#mars"
+                class="text-sm text-gray-400 transition duration-300 hover:text-white"
+            >
+                Mars
+            </a>
+
+            <a
+                href="#webb"
+                class="text-sm text-gray-400 transition duration-300 hover:text-white"
+            >
+                James Webb
+            </a>
+
+        </nav>
+
+
+        <!-- RIGHT -->
+
+        <div class="flex items-center gap-3">
+
+            <button
+                class="hidden h-10 w-10 items-center justify-center rounded-full border border-white/10 text-gray-400 transition duration-300 hover:border-white/40 hover:text-white sm:flex"
+            >
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+            </button>
+
+
+            <a
+                href="#missions"
+                class="rounded-full bg-white px-5 py-2.5 text-sm font-bold text-black transition duration-300 hover:-translate-y-1 hover:bg-gray-200"
+            >
+                Explore
+            </a>
+
+
+            <button
+                class="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 md:hidden"
+            >
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section
+    id="home"
+    class="relative flex min-h-screen items-center overflow-hidden"
+>
+
+    <!-- BACKGROUND IMAGE -->
+
+    <div class="absolute inset-0">
+
+        <img
+            src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=2000&q=90"
+            alt="Earth from space"
+            class="h-full w-full object-cover"
+            onerror="this.src='https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2000&q=90'"
+        >
+
+        <div class="absolute inset-0 bg-black/70"></div>
+
+        <div
+            class="absolute inset-0 bg-gradient-to-r from-black via-black/70 to-transparent"
+        ></div>
+
+        <div
+            class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-black/20"
+        ></div>
+
+    </div>
+
+
+    <!-- CONTENT -->
+
+    <div
+        class="relative mx-auto w-full max-w-7xl px-6 pt-28"
+    >
+
+        <div class="max-w-3xl">
+
+
+            <!-- BADGE -->
+
+            <div
+                class="mb-7 inline-flex items-center gap-3 rounded-full border border-white/20 bg-white/5 px-5 py-2.5 text-sm backdrop-blur-md transition duration-500 hover:border-white/40 hover:bg-white/10"
+            >
+
+                <span
+                    class="h-2 w-2 animate-pulse rounded-full bg-red-500"
+                ></span>
+
+                NASA • HUMAN SPACE EXPLORATION
+
+            </div>
+
+
+            <!-- HEADING -->
+
+            <h2
+                class="text-5xl font-black leading-[1.05] tracking-tight sm:text-6xl lg:text-8xl"
+            >
+
+                WE
+
+                <span class="text-blue-500">
+                    EXPLORE.
+                </span>
+
+                <br>
+
+                WE
+
+                <span class="text-red-500">
+                    DISCOVER.
+                </span>
+
+                <br>
+
+                WE
+
+                <span>
+                    GO BEYOND.
+                </span>
+
+            </h2>
+
+
+            <p
+                class="mt-7 max-w-2xl text-lg leading-8 text-gray-300 sm:text-xl"
+            >
+
+                From the Moon to Mars and beyond, NASA pushes the
+                boundaries of human knowledge and explores the universe.
+
+            </p>
+
+
+            <!-- BUTTONS -->
+
+            <div
+                class="mt-9 flex flex-col gap-4 sm:flex-row"
+            >
+
+                <a
+                    href="#missions"
+                    class="group inline-flex items-center justify-center gap-3 rounded-full bg-white px-7 py-4 font-bold text-black transition duration-300 hover:-translate-y-1 hover:bg-gray-200"
+                >
+
+                    Explore Missions
+
+                    <i
+                        class="fa-solid fa-arrow-right transition duration-300 group-hover:translate-x-2"
+                    ></i>
+
+                </a>
+
+
+                <a
+                    href="#artemis"
+                    class="inline-flex items-center justify-center gap-3 rounded-full border border-white/30 bg-white/5 px-7 py-4 font-bold backdrop-blur-md transition duration-300 hover:-translate-y-1 hover:border-white"
+                >
+
+                    <i class="fa-solid fa-rocket"></i>
+
+                    Discover Artemis
+
+                </a>
+
+            </div>
+
+
+            <!-- STATS -->
+
+            <div
+                class="mt-14 grid max-w-xl grid-cols-3 gap-6 border-t border-white/20 pt-7"
+            >
+
+                <div>
+
+                    <i class="fa-solid fa-rocket text-blue-500"></i>
+
+                    <h3 class="mt-2 text-2xl font-black sm:text-3xl">
+                        60+
+                    </h3>
+
+                    <p class="text-xs text-gray-400">
+                        Years Exploring
+                    </p>
+
+                </div>
+
+
+                <div>
+
+                    <i class="fa-solid fa-satellite text-purple-500"></i>
+
+                    <h3 class="mt-2 text-2xl font-black sm:text-3xl">
+                        100+
+                    </h3>
+
+                    <p class="text-xs text-gray-400">
+                        Active Missions
+                    </p>
+
+                </div>
+
+
+                <div>
+
+                    <i class="fa-solid fa-star text-yellow-500"></i>
+
+                    <h3 class="mt-2 text-2xl font-black sm:text-3xl">
+                        ∞
+                    </h3>
+
+                    <p class="text-xs text-gray-400">
+                        Possibilities
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- SCROLL -->
+
+    <div
+        class="absolute bottom-8 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-3 text-xs text-gray-500 sm:flex"
+    >
+
+        <span>
+            SCROLL TO EXPLORE
+        </span>
+
+        <i class="fa-solid fa-chevron-down animate-bounce"></i>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     INTRO
+===================================================== -->
+
+<section
+    class="border-y border-white/10 bg-zinc-950 py-20"
+>
+
+    <div
+        class="mx-auto grid max-w-7xl gap-12 px-6 lg:grid-cols-2 lg:items-center"
+    >
+
+        <!-- TEXT -->
+
+        <div>
+
+            <span
+                class="text-sm font-bold uppercase tracking-[0.3em] text-blue-500"
+            >
+                Beyond Earth
+            </span>
+
+
+            <h2
+                class="mt-4 text-4xl font-black sm:text-5xl"
+            >
+
+                The universe is
+
+                <span class="text-blue-500">
+                    waiting.
+                </span>
+
+            </h2>
+
+
+            <p
+                class="mt-6 max-w-xl leading-8 text-gray-400"
+            >
+
+                NASA's missions explore our solar system, study distant
+                worlds, observe the universe and develop technologies
+                that help humanity travel farther than ever before.
+
+            </p>
+
+
+            <div class="mt-8 flex flex-wrap gap-3">
+
+                <span
+                    class="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs text-gray-400 transition hover:border-blue-500/40 hover:text-white"
+                >
+
+                    <i
+                        class="fa-solid fa-rocket mr-2 text-blue-500"
+                    ></i>
+
+                    Space Exploration
+
+                </span>
+
+
+                <span
+                    class="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs text-gray-400 transition hover:border-green-500/40 hover:text-white"
+                >
+
+                    <i
+                        class="fa-solid fa-earth-americas mr-2 text-green-500"
+                    ></i>
+
+                    Earth Science
+
+                </span>
+
+
+                <span
+                    class="rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs text-gray-400 transition hover:border-purple-500/40 hover:text-white"
+                >
+
+                    <i
+                        class="fa-solid fa-star mr-2 text-purple-500"
+                    ></i>
+
+                    Astronomy
+
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- IMAGE -->
+
+        <div
+            class="group relative overflow-hidden rounded-3xl border border-white/10"
+        >
+
+            <img
+                src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1200&q=90"
+                alt="Galaxy"
+                class="h-[420px] w-full object-cover transition duration-700 group-hover:scale-110"
+                onerror="this.src='https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&q=90'"
+            >
+
+            <div
+                class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black via-black/60 to-transparent p-7"
+            >
+
+                <p class="text-sm font-semibold">
+                    Explore the Unknown
+                </p>
+
+                <p class="mt-1 text-xs text-gray-400">
+                    Humanity's journey beyond Earth continues.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     MISSIONS
+===================================================== -->
+
+<section
+    id="missions"
+    class="py-24"
+>
+
+    <div class="mx-auto max-w-7xl px-6">
+
+
+        <!-- TITLE -->
+
+        <div
+            class="flex flex-col justify-between gap-6 md:flex-row md:items-end"
+        >
+
+            <div>
+
+                <span
+                    class="text-sm font-bold uppercase tracking-[0.3em] text-red-500"
+                >
+                    Featured Missions
+                </span>
+
+                <h2
+                    class="mt-4 text-4xl font-black sm:text-5xl"
+                >
+
+                    Missions Beyond
+
+                    <span class="text-gray-500">
+                        Imagination.
+                    </span>
+
+                </h2>
+
+            </div>
+
+
+            <a
+                href="#"
+                class="group inline-flex items-center gap-2 text-sm font-bold text-gray-400 hover:text-white"
+            >
+
+                View All Missions
+
+                <i
+                    class="fa-solid fa-arrow-right transition group-hover:translate-x-2"
+                ></i>
+
+            </a>
+
+        </div>
+
+
+
+        <!-- CARDS -->
+
+        <div
+            class="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-3"
+        >
+
+
+            <!-- ARTEMIS CARD -->
+
+            <article
+                class="group overflow-hidden rounded-3xl border border-white/10 bg-zinc-950 transition duration-500 hover:-translate-y-3 hover:border-blue-500/40"
+            >
+
+                <div class="relative h-72 overflow-hidden">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1517976547714-720226b864c1?auto=format&fit=crop&w=1000&q=90"
+                        alt="Rocket launch"
+                        class="h-full w-full object-cover transition duration-700 group-hover:scale-110"
+                        onerror="this.src='https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1000&q=90'"
+                    >
+
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"
+                    ></div>
+
+
+                    <span
+                        class="absolute left-5 top-5 rounded-full bg-blue-600 px-4 py-1.5 text-xs font-bold"
+                    >
+
+                        <i class="fa-solid fa-moon mr-1"></i>
+
+                        ARTEMIS
+
+                    </span>
+
+                </div>
+
+
+                <div class="p-7">
+
+                    <p
+                        class="text-xs uppercase tracking-widest text-blue-500"
+                    >
+                        Moon Exploration
+                    </p>
+
+
+                    <h3 class="mt-3 text-2xl font-bold">
+                        Return to the Moon
+                    </h3>
+
+
+                    <p
+                        class="mt-3 text-sm leading-7 text-gray-500"
+                    >
+
+                        Artemis is NASA's campaign to explore more of
+                        the Moon and prepare for future missions to Mars.
+
+                    </p>
+
+
+                    <a
+                        href="#artemis"
+                        class="mt-6 inline-flex items-center gap-2 text-sm font-bold"
+                    >
+
+                        Explore Artemis
+
+                        <i
+                            class="fa-solid fa-arrow-right transition group-hover:translate-x-2"
+                        ></i>
+
+                    </a>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- WEBB CARD -->
+
+            <article
+                class="group overflow-hidden rounded-3xl border border-white/10 bg-zinc-950 transition duration-500 hover:-translate-y-3 hover:border-purple-500/40"
+            >
+
+                <div class="relative h-72 overflow-hidden">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1534791547706-8d448f7965e7?auto=format&fit=crop&w=1000&q=90"
+                        alt="Deep space"
+                        class="h-full w-full object-cover transition duration-700 group-hover:scale-110"
+                        onerror="this.src='https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1000&q=90'"
+                    >
+
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"
+                    ></div>
+
+
+                    <span
+                        class="absolute left-5 top-5 rounded-full bg-purple-600 px-4 py-1.5 text-xs font-bold"
+                    >
+
+                        <i class="fa-solid fa-star mr-1"></i>
+
+                        WEBB
+
+                    </span>
+
+                </div>
+
+
+                <div class="p-7">
+
+                    <p
+                        class="text-xs uppercase tracking-widest text-purple-500"
+                    >
+                        Deep Space
+                    </p>
+
+
+                    <h3 class="mt-3 text-2xl font-bold">
+                        James Webb
+                    </h3>
+
+
+                    <p
+                        class="mt-3 text-sm leading-7 text-gray-500"
+                    >
+
+                        Webb studies the history of the universe,
+                        distant galaxies and planetary systems.
+
+                    </p>
+
+
+                    <a
+                        href="#webb"
+                        class="mt-6 inline-flex items-center gap-2 text-sm font-bold"
+                    >
+
+                        Discover Webb
+
+                        <i
+                            class="fa-solid fa-arrow-right transition group-hover:translate-x-2"
+                        ></i>
+
+                    </a>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- MARS CARD -->
+
+            <article
+                class="group overflow-hidden rounded-3xl border border-white/10 bg-zinc-950 transition duration-500 hover:-translate-y-3 hover:border-red-500/40"
+            >
+
+                <div class="relative h-72 overflow-hidden">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=1000&q=90"
+                        alt="Mars"
+                        class="h-full w-full object-cover transition duration-700 group-hover:scale-110"
+                        onerror="this.src='https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?auto=format&fit=crop&w=1000&q=90'"
+                    >
+
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"
+                    ></div>
+
+
+                    <span
+                        class="absolute left-5 top-5 rounded-full bg-red-600 px-4 py-1.5 text-xs font-bold"
+                    >
+
+                        <i class="fa-solid fa-globe mr-1"></i>
+
+                        MARS
+
+                    </span>
+
+                </div>
+
+
+                <div class="p-7">
+
+                    <p
+                        class="text-xs uppercase tracking-widest text-red-500"
+                    >
+                        Red Planet
+                    </p>
+
+
+                    <h3 class="mt-3 text-2xl font-bold">
+                        Perseverance
+                    </h3>
+
+
+                    <p
+                        class="mt-3 text-sm leading-7 text-gray-500"
+                    >
+
+                        Perseverance explores Mars and studies
+                        rocks, regolith and the planet's ancient environment.
+
+                    </p>
+
+
+                    <a
+                        href="#mars"
+                        class="mt-6 inline-flex items-center gap-2 text-sm font-bold"
+                    >
+
+                        Explore Mars
+
+                        <i
+                            class="fa-solid fa-arrow-right transition group-hover:translate-x-2"
+                        ></i>
+
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     ARTEMIS
+===================================================== -->
+
+<section
+    id="artemis"
+    class="relative overflow-hidden bg-zinc-950 py-24"
+>
+
+    <div
+        class="absolute right-0 top-0 h-96 w-96 rounded-full bg-blue-600/10 blur-[120px]"
+    ></div>
+
+
+    <div
+        class="mx-auto grid max-w-7xl items-center gap-14 px-6 lg:grid-cols-2"
+    >
+
+        <!-- IMAGE -->
+
+        <div class="relative">
+
+            <div
+                class="absolute -inset-4 rounded-3xl bg-blue-600/10 blur-2xl"
+            ></div>
+
+
+            <div
+                class="relative overflow-hidden rounded-3xl border border-white/10"
+            >
+
+                <img
+                    src="https://images.unsplash.com/photo-1517976547714-720226b864c1?auto=format&fit=crop&w=1200&q=90"
+                    alt="Artemis rocket"
+                    class="h-[500px] w-full object-cover transition duration-700 hover:scale-105"
+                    onerror="this.src='https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1200&q=90'"
+                >
+
+            </div>
+
+        </div>
+
+
+
+        <!-- CONTENT -->
+
+        <div>
+
+            <div class="flex items-center gap-3">
+
+                <span class="h-px w-10 bg-blue-500"></span>
+
+                <span
+                    class="text-sm font-bold uppercase tracking-[0.3em] text-blue-500"
+                >
+                    Artemis
+                </span>
+
+            </div>
+
+
+            <h2
+                class="mt-5 text-4xl font-black sm:text-6xl"
+            >
+
+                The next giant
+
+                <span class="text-blue-500">
+                    leap.
+                </span>
+
+            </h2>
+
+
+            <p
+                class="mt-6 leading-8 text-gray-400"
+            >
+
+                NASA's Artemis campaign is helping establish a path
+                for sustained lunar exploration and future human
+                missions farther into the solar system.
+
+            </p>
+
+
+            <!-- FEATURES -->
+
+            <div class="mt-9 space-y-5">
+
+
+                <div
+                    class="group flex gap-4"
+                >
+
+                    <div
+                        class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-blue-500/10 text-blue-500 transition group-hover:scale-110"
+                    >
+
+                        <i class="fa-solid fa-moon"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <h3 class="font-bold">
+                            Lunar Exploration
+                        </h3>
+
+                        <p class="mt-1 text-sm text-gray-500">
+                            Explore and study the lunar surface.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div
+                    class="group flex gap-4"
+                >
+
+                    <div
+                        class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-blue-500/10 text-blue-500 transition group-hover:scale-110"
+                    >
+
+                        <i class="fa-solid fa-flask"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <h3 class="font-bold">
+                            Scientific Discovery
+                        </h3>
+
+                        <p class="mt-1 text-sm text-gray-500">
+                            Conduct science beyond Earth's orbit.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div
+                    class="group flex gap-4"
+                >
+
+                    <div
+                        class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-blue-500/10 text-blue-500 transition group-hover:scale-110"
+                    >
+
+                        <i class="fa-solid fa-user-astronaut"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <h3 class="font-bold">
+                            Human Exploration
+                        </h3>
+
+                        <p class="mt-1 text-sm text-gray-500">
+                            Prepare for future deep-space missions.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <a
+                href="#"
+                class="group mt-9 inline-flex items-center gap-3 rounded-full bg-blue-600 px-7 py-3.5 font-bold transition duration-300 hover:-translate-y-1 hover:bg-blue-500"
+            >
+
+                Learn About Artemis
+
+                <i
+                    class="fa-solid fa-arrow-right transition group-hover:translate-x-2"
+                ></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     MARS
+===================================================== -->
+
+<section
+    id="mars"
+    class="relative overflow-hidden py-24"
+>
+
+    <div
+        class="absolute left-0 top-1/4 h-96 w-96 rounded-full bg-red-600/10 blur-[130px]"
+    ></div>
+
+
+    <div
+        class="mx-auto grid max-w-7xl items-center gap-14 px-6 lg:grid-cols-2"
+    >
+
+        <!-- TEXT -->
+
+        <div>
+
+            <span
+                class="text-sm font-bold uppercase tracking-[0.3em] text-red-500"
+            >
+                Mars Exploration
+            </span>
+
+
+            <h2
+                class="mt-4 text-4xl font-black sm:text-6xl"
+            >
+
+                Meet the
+
+                <span class="text-red-500">
+                    Red Planet.
+                </span>
+
+            </h2>
+
+
+            <p
+                class="mt-6 leading-8 text-gray-400"
+            >
+
+                Mars remains one of NASA's major exploration goals.
+                Scientists study the planet to understand its history,
+                geology and potential habitability.
+
+            </p>
+
+
+            <!-- BOXES -->
+
+            <div
+                class="mt-9 grid grid-cols-2 gap-4"
+            >
+
+                <div
+                    class="group rounded-2xl border border-white/10 bg-white/5 p-5 transition duration-300 hover:-translate-y-1 hover:border-red-500/40"
+                >
+
+                    <i
+                        class="fa-solid fa-globe text-2xl text-red-500 transition group-hover:scale-125"
+                    ></i>
+
+                    <p class="mt-3 text-xl font-black">
+                        MARS
+                    </p>
+
+                    <p class="mt-1 text-xs text-gray-500">
+                        Our neighboring world
+                    </p>
+
+                </div>
+
+
+                <div
+                    class="group rounded-2xl border border-white/10 bg-white/5 p-5 transition duration-300 hover:-translate-y-1 hover:border-red-500/40"
+                >
+
+                    <i
+                        class="fa-solid fa-robot text-2xl text-red-500 transition group-hover:scale-125"
+                    ></i>
+
+                    <p class="mt-3 text-xl font-black">
+                        ROVERS
+                    </p>
+
+                    <p class="mt-1 text-xs text-gray-500">
+                        Robotic explorers
+                    </p>
+
+                </div>
+
+
+                <div
+                    class="group rounded-2xl border border-white/10 bg-white/5 p-5 transition duration-300 hover:-translate-y-1 hover:border-red-500/40"
+                >
+
+                    <i
+                        class="fa-solid fa-microscope text-2xl text-red-500 transition group-hover:scale-125"
+                    ></i>
+
+                    <p class="mt-3 text-xl font-black">
+                        SCIENCE
+                    </p>
+
+                    <p class="mt-1 text-xs text-gray-500">
+                        Martian geology
+                    </p>
+
+                </div>
+
+
+                <div
+                    class="group rounded-2xl border border-white/10 bg-white/5 p-5 transition duration-300 hover:-translate-y-1 hover:border-red-500/40"
+                >
+
+                    <i
+                        class="fa-solid fa-user-astronaut text-2xl text-red-500 transition group-hover:scale-125"
+                    ></i>
+
+                    <p class="mt-3 text-xl font-black">
+                        FUTURE
+                    </p>
+
+                    <p class="mt-1 text-xs text-gray-500">
+                        Human exploration
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- MARS IMAGE -->
+
+        <div
+            class="group relative overflow-hidden rounded-3xl border border-white/10"
+        >
+
+            <img
+                src="https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?auto=format&fit=crop&w=1200&q=90"
+                alt="Mars planet"
+                class="h-[550px] w-full object-cover transition duration-1000 group-hover:scale-110"
+                onerror="this.src='https://images.unsplash.com/photo-1614728263952-84ea256f9679?auto=format&fit=crop&w=1200&q=90'"
+            >
+
+
+            <div
+                class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black p-8"
+            >
+
+                <p
+                    class="text-xs uppercase tracking-[0.3em] text-red-400"
+                >
+                    The Red Planet
+                </p>
+
+                <p class="mt-2 text-2xl font-black">
+                    Mars
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     JAMES WEBB
+===================================================== -->
+
+<section
+    id="webb"
+    class="bg-zinc-950 py-24"
+>
+
+    <div
+        class="mx-auto grid max-w-7xl items-center gap-14 px-6 lg:grid-cols-2"
+    >
+
+
+        <!-- IMAGE -->
+
+        <div
+            class="group relative overflow-hidden rounded-3xl border border-white/10"
+        >
+
+            <img
+                src="https://images.unsplash.com/photo-1534791547706-8d448f7965e7?auto=format&fit=crop&w=1200&q=90"
+                alt="James Webb Space Telescope"
+                class="h-[520px] w-full object-cover transition duration-1000 group-hover:scale-110"
+                onerror="this.src='https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1200&q=90'"
+            >
+
+
+            <div
+                class="absolute inset-0 bg-gradient-to-t from-black/90 via-transparent to-transparent"
+            ></div>
+
+
+            <div class="absolute bottom-8 left-8">
+
+                <span
+                    class="rounded-full bg-purple-600 px-4 py-2 text-xs font-bold"
+                >
+                    JWST
+                </span>
+
+
+                <p
+                    class="mt-3 text-2xl font-black"
+                >
+                    Looking deeper into the universe.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- CONTENT -->
+
+        <div>
+
+            <span
+                class="text-sm font-bold uppercase tracking-[0.3em] text-purple-500"
+            >
+                James Webb Space Telescope
+            </span>
+
+
+            <h2
+                class="mt-4 text-4xl font-black sm:text-6xl"
+            >
+
+                See the universe
+
+                <span class="text-purple-500">
+                    differently.
+                </span>
+
+            </h2>
+
+
+            <p
+                class="mt-6 leading-8 text-gray-400"
+            >
+
+                The James Webb Space Telescope observes the universe
+                across infrared wavelengths, helping scientists study
+                galaxies, stars and planetary systems.
+
+            </p>
+
+
+            <!-- FEATURES -->
+
+            <div class="mt-9 space-y-4">
+
+
+                <div
+                    class="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/5 p-5 transition duration-300 hover:translate-x-2 hover:border-purple-500/30"
+                >
+
+                    <div
+                        class="flex h-12 w-12 items-center justify-center rounded-xl bg-purple-500/10 text-purple-500"
+                    >
+
+                        <i class="fa-solid fa-star"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <h3 class="font-bold">
+                            Early Universe
+                        </h3>
+
+                        <p class="mt-1 text-sm text-gray-500">
+                            Study distant galaxies and cosmic history.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div
+                    class="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/5 p-5 transition duration-300 hover:translate-x-2 hover:border-purple-500/30"
+                >
+
+                    <div
+                        class="flex h-12 w-12 items-center justify-center rounded-xl bg-purple-500/10 text-purple-500"
+                    >
+
+                        <i class="fa-solid fa-satellite"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <h3 class="font-bold">
+                            Distant Worlds
+                        </h3>
+
+                        <p class="mt-1 text-sm text-gray-500">
+                            Investigate planets beyond our solar system.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div
+                    class="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/5 p-5 transition duration-300 hover:translate-x-2 hover:border-purple-500/30"
+                >
+
+                    <div
+                        class="flex h-12 w-12 items-center justify-center rounded-xl bg-purple-500/10 text-purple-500"
+                    >
+
+                        <i class="fa-solid fa-sun"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <h3 class="font-bold">
+                            Star Formation
+                        </h3>
+
+                        <p class="mt-1 text-sm text-gray-500">
+                            Observe how stars and planetary systems form.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <a
+                href="#"
+                class="group mt-9 inline-flex items-center gap-3 rounded-full border border-purple-500/40 px-7 py-3.5 font-bold text-purple-400 transition duration-300 hover:-translate-y-1 hover:bg-purple-500/10"
+            >
+
+                Explore Webb
+
+                <i
+                    class="fa-solid fa-arrow-right transition group-hover:translate-x-2"
+                ></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     STATS
+===================================================== -->
+
+<section
+    class="border-y border-white/10 bg-black py-20"
+>
+
+    <div class="mx-auto max-w-7xl px-6">
+
+        <div class="mb-14 text-center">
+
+            <span
+                class="text-sm font-bold uppercase tracking-[0.3em] text-blue-500"
+            >
+                By The Numbers
+            </span>
+
+            <h2
+                class="mt-4 text-4xl font-black"
+            >
+                Exploring What's Out There
+            </h2>
+
+        </div>
+
+
+        <div
+            class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4"
+        >
+
+
+            <div
+                class="group rounded-3xl border border-white/10 bg-zinc-950 p-8 text-center transition duration-500 hover:-translate-y-2 hover:border-blue-500/40"
+            >
+
+                <i
+                    class="fa-solid fa-earth-americas text-3xl text-blue-500 transition group-hover:scale-125"
+                ></i>
+
+                <h3 class="mt-5 text-4xl font-black">
+                    8
+                </h3>
+
+                <p class="mt-2 text-sm text-gray-500">
+                    Planets
+                </p>
+
+            </div>
+
+
+            <div
+                class="group rounded-3xl border border-white/10 bg-zinc-950 p-8 text-center transition duration-500 hover:-translate-y-2 hover:border-purple-500/40"
+            >
+
+                <i
+                    class="fa-solid fa-star text-3xl text-purple-500 transition group-hover:scale-125"
+                ></i>
+
+                <h3 class="mt-5 text-4xl font-black">
+                    ∞
+                </h3>
+
+                <p class="mt-2 text-sm text-gray-500">
+                    Stars
+                </p>
+
+            </div>
+
+
+            <div
+                class="group rounded-3xl border border-white/10 bg-zinc-950 p-8 text-center transition duration-500 hover:-translate-y-2 hover:border-red-500/40"
+            >
+
+                <i
+                    class="fa-solid fa-globe text-3xl text-red-500 transition group-hover:scale-125"
+                ></i>
+
+                <h3 class="mt-5 text-4xl font-black">
+                    1
+                </h3>
+
+                <p class="mt-2 text-sm text-gray-500">
+                    Home Planet
+                </p>
+
+            </div>
+
+
+            <div
+                class="group rounded-3xl border border-white/10 bg-zinc-950 p-8 text-center transition duration-500 hover:-translate-y-2 hover:border-yellow-500/40"
+            >
+
+                <i
+                    class="fa-solid fa-rocket text-3xl text-yellow-500 transition group-hover:scale-125"
+                ></i>
+
+                <h3 class="mt-5 text-4xl font-black">
+                    ∞
+                </h3>
+
+                <p class="mt-2 text-sm text-gray-500">
+                    Possibilities
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     CTA
+===================================================== -->
+
+<section
+    class="relative overflow-hidden px-6 py-24"
+>
+
+    <div class="absolute inset-0">
+
+        <img
+            src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2000&q=90"
+            alt="Galaxy background"
+            class="h-full w-full object-cover opacity-40"
+            onerror="this.src='https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=2000&q=90'"
+        >
+
+        <div class="absolute inset-0 bg-black/70"></div>
+
+    </div>
+
+
+    <div
+        class="relative mx-auto max-w-4xl text-center"
+    >
+
+        <i
+            class="fa-solid fa-rocket text-4xl text-blue-500"
+        ></i>
+
+
+        <span
+            class="mt-5 block text-sm font-bold uppercase tracking-[0.3em] text-blue-400"
+        >
+            Keep Exploring
+        </span>
+
+
+        <h2
+            class="mt-5 text-4xl font-black sm:text-6xl"
+        >
+
+            The journey
+
+            <span class="text-blue-500">
+                continues.
+            </span>
+
+        </h2>
+
+
+        <p
+            class="mx-auto mt-6 max-w-2xl leading-8 text-gray-400"
+        >
+
+            There is always more to discover. Explore missions,
+            science and stories from across the universe.
+
+        </p>
+
+
+        <div
+            class="mt-9 flex flex-col justify-center gap-4 sm:flex-row"
+        >
+
+            <a
+                href="#missions"
+                class="group inline-flex items-center justify-center gap-3 rounded-full bg-white px-8 py-4 font-bold text-black transition duration-300 hover:-translate-y-1 hover:bg-gray-200"
+            >
+
+                Explore Missions
+
+                <i
+                    class="fa-solid fa-arrow-right transition group-hover:translate-x-2"
+                ></i>
+
+            </a>
+
+
+            <a
+                href="#home"
+                class="inline-flex items-center justify-center gap-3 rounded-full border border-white/20 bg-white/5 px-8 py-4 font-bold backdrop-blur-md transition duration-300 hover:-translate-y-1 hover:border-white/40"
+            >
+
+                <i class="fa-solid fa-globe"></i>
+
+                Back To Top
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer
+    class="border-t border-white/10 bg-black"
+>
+
+    <div class="mx-auto max-w-7xl px-6 py-14">
+
+        <div
+            class="grid gap-10 md:grid-cols-2 lg:grid-cols-4"
+        >
+
+
+            <!-- BRAND -->
+
+            <div>
+
+                <div class="flex items-center gap-3">
+
+                    <div
+                        class="flex h-11 w-11 items-center justify-center rounded-full bg-white"
+                    >
+
+                        <span
+                            class="text-xs font-black italic text-blue-700"
+                        >
+                            NASA
+                        </span>
+
+                    </div>
+
+
+                    <div>
+
+                        <h2 class="font-bold">
+                            NASA
+                        </h2>
+
+                        <p
+                            class="text-[8px] uppercase tracking-[0.25em] text-gray-600"
+                        >
+                            Explore Beyond
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <p
+                    class="mt-5 max-w-xs text-sm leading-7 text-gray-600"
+                >
+
+                    Exploring the universe, advancing science and
+                    inspiring the next generation of explorers.
+
+                </p>
+
+
+                <!-- SOCIAL -->
+
+                <div class="mt-6 flex gap-3">
+
+                    <a
+                        href="#"
+                        class="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-gray-500 transition hover:-translate-y-1 hover:bg-blue-600 hover:text-white"
+                    >
+
+                        <i class="fa-brands fa-x-twitter"></i>
+
+                    </a>
+
+
+                    <a
+                        href="#"
+                        class="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-gray-500 transition hover:-translate-y-1 hover:bg-red-600 hover:text-white"
+                    >
+
+                        <i class="fa-brands fa-youtube"></i>
+
+                    </a>
+
+
+                    <a
+                        href="#"
+                        class="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-gray-500 transition hover:-translate-y-1 hover:bg-purple-600 hover:text-white"
+                    >
+
+                        <i class="fa-brands fa-instagram"></i>
+
+                    </a>
+
+
+                    <a
+                        href="#"
+                        class="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 text-gray-500 transition hover:-translate-y-1 hover:bg-blue-600 hover:text-white"
+                    >
+
+                        <i class="fa-brands fa-facebook-f"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- EXPLORE -->
+
+            <div>
+
+                <h3 class="font-bold">
+                    Explore
+                </h3>
+
+                <ul
+                    class="mt-5 space-y-3 text-sm text-gray-600"
+                >
+
+                    <li>
+                        <a
+                            href="#missions"
+                            class="transition hover:text-white"
+                        >
+                            Missions
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="#artemis"
+                            class="transition hover:text-white"
+                        >
+                            Artemis
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="#mars"
+                            class="transition hover:text-white"
+                        >
+                            Mars
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="#webb"
+                            class="transition hover:text-white"
+                        >
+                            James Webb
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+
+            <!-- RESOURCES -->
+
+            <div>
+
+                <h3 class="font-bold">
+                    Resources
+                </h3>
+
+                <ul
+                    class="mt-5 space-y-3 text-sm text-gray-600"
+                >
+
+                    <li>
+                        <a
+                            href="#"
+                            class="transition hover:text-white"
+                        >
+                            NASA Images
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="#"
+                            class="transition hover:text-white"
+                        >
+                            NASA Science
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="#"
+                            class="transition hover:text-white"
+                        >
+                            Education
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="#"
+                            class="transition hover:text-white"
+                        >
+                            News
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+
+            <!-- NEWSLETTER -->
+
+            <div>
+
+                <h3 class="font-bold">
+                    Stay Curious
+                </h3>
+
+
+                <p
+                    class="mt-5 text-sm leading-6 text-gray-600"
+                >
+
+                    Get space news, mission updates and discoveries.
+
+                </p>
+
+
+                <div class="mt-5 flex">
+
+                    <input
+                        type="email"
+                        placeholder="Your email"
+                        class="min-w-0 flex-1 rounded-l-full border border-white/10 bg-zinc-950 px-4 py-3 text-sm outline-none focus:border-blue-500"
+                    >
+
+
+                    <button
+                        class="rounded-r-full bg-blue-600 px-5 transition hover:bg-blue-500"
+                    >
+
+                        <i class="fa-solid fa-paper-plane"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- COPYRIGHT -->
+
+        <div
+            class="mt-12 flex flex-col justify-between gap-4 border-t border-white/10 pt-8 text-xs text-gray-700 sm:flex-row"
+        >
+
+            <p>
+                © 2026 NASA Exploration Experience.
+            </p>
+
+
+            <div class="flex gap-6">
+
+                <a
+                    href="#"
+                    class="transition hover:text-gray-400"
+                >
+                    Privacy
+                </a>
+
+                <a
+                    href="#"
+                    class="transition hover:text-gray-400"
+                >
+                    Terms
+                </a>
+
+                <a
+                    href="#"
+                    class="transition hover:text-gray-400"
+                >
+                    Accessibility
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+</body>
+
+</html>
